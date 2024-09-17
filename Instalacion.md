@@ -41,13 +41,19 @@ Para la instalación de este sistema se tienen dos opciones:
 - Copiar código
 ```bash
   git clone https://github.com/tu_usuario/tu_proyecto.git
+
+
 - Navegar a la carpeta del proyecto:
 
 - Copiar código
-```
+```bash
   cd tu_proyecto
+
+
 - Levantar el servidor local de PHP:
 - Copiar código
-```
+```bash
   php -S localhost:8000
+
+
 - Abrir http://localhost:8000 en el navegador para acceder al sistema.
