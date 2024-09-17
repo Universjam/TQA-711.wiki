@@ -1,8 +1,8 @@
-###Instalación
+### Instalación
 
 Para la instalación de este sistema se tienen dos opciones:
 
-##Requisitos previos (opcionales):
+## Requisitos previos (opcionales):
 - **MySQL** (version 5.7 o superior)
 - **git** (opcional si deseas clonar el repositorio por comando)
 - **XAMPP** (opcional si deseas levantar el host por xampp)
