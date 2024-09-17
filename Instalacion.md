@@ -54,6 +54,6 @@ Para la instalación de este sistema se tienen dos opciones:
 - Copiar código
 ```
   php -S localhost:8000
-
+```
 
 - Abrir http://localhost:8000 en el navegador para acceder al sistema.
