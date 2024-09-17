@@ -1,4 +1,4 @@
-#Instalación
+###Instalación
 
 Para la instalación de este sistema se tienen dos opciones:
 
@@ -8,7 +8,7 @@ Para la instalación de este sistema se tienen dos opciones:
 - **XAMPP** (opcional si deseas levantar el host por xampp)
 - **PHP** (opcional si deseas instalar por comando)
 
-## 1. Instalación con Xampp
+### 1. Instalación con Xampp
 
 ### Paso 1: Descargar XAMPP
 
