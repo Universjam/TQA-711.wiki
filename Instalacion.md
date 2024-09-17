@@ -41,14 +41,14 @@ Para la instalación de este sistema se tienen dos opciones:
 - Copiar código
 ```
   git clone https://github.com/tu_usuario/tu_proyecto.git
-
+```
 
 - Navegar a la carpeta del proyecto:
 
 - Copiar código
 ```
   cd tu_proyecto
-
+```
 
 - Levantar el servidor local de PHP:
 - Copiar código
